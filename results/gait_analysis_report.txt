@@ -1,0 +1,29 @@
+============================================================
+GAIT ANALYSIS REPORT
+============================================================
+
+Video: data/sample_videos/video_10.mp4
+Total Frames: 193
+FPS: 30.0
+Duration: 6.43 seconds
+
+------------------------------------------------------------
+POSE ESTIMATION RESULTS
+------------------------------------------------------------
+Frames with detected pose: 0
+Detection rate: 0.00%
+
+------------------------------------------------------------
+FEATURE EXTRACTION
+------------------------------------------------------------
+GEI shape: (480, 640)
+Hybrid feature dimensions: 8240
+
+------------------------------------------------------------
+OUTPUT FILES
+------------------------------------------------------------
+✓ Pose video: outputs/pose_videos/pose_output.mp4
+✓ Silhouette video: outputs/silhouettes/silhouette_output.mp4
+✓ GEI image: outputs/gei_images/gait_energy_image.jpg
+✓ Parameter plots: outputs/plots/
+✓ Parameter data: results/gait_parameters.csv
