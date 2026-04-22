@@ -1,10 +1,10 @@
 # Hybrid Gait Analysis System
 
-## 🎯 Production-Ready Gait Analysis for Real-World Environments
+## Production-Ready Gait Analysis for Real-World Environments
 
 A comprehensive computer vision-based gait analysis framework that combines **YOLOv8 pose estimation** and **advanced silhouette analysis** for human gait recognition, biometric identification, and clinical assessment. **Optimized for CCTV footage and surveillance applications.**
 
-## 📋 Project Overview
+## Project Overview
 
 This system analyzes human walking patterns using ordinary RGB video footage, eliminating the need for expensive motion-capture equipment or wearable sensors. It integrates state-of-the-art deep learning models with robust algorithms to work in challenging real-world conditions.
 
@@ -16,20 +16,20 @@ This system analyzes human walking patterns using ordinary RGB video footage, el
 - **Adaptive Detection**: Camera-angle agnostic abnormality detection
 - **Multi-Modal Fusion**: 8,232-dimensional hybrid features
 
-## 🎯 Key Features
+## Key Features
 
-✅ **CCTV-Ready**: Optimized for low-resolution surveillance footage (320x240 to 4K)
-✅ **Robust**: Works in challenging conditions (low light, motion blur, occlusions)
-✅ **Angle-Invariant**: Handles side, front, overhead, and oblique camera angles
-✅ **Non-intrusive**: Works with standard RGB cameras (webcam, smartphone, CCTV)
-✅ **Markerless**: No special equipment or body markers required
-✅ **Comprehensive**: Combines pose-based and appearance-based analysis
-✅ **Clinical**: Computes 7 medically relevant gait parameters
-✅ **Biometric**: Supports person identification and verification
-✅ **Real-time capable**: 15-60 FPS processing (resolution dependent)
-✅ **Production-Ready**: Comprehensive error handling and graceful degradation
+ **CCTV-Ready**: Optimized for low-resolution surveillance footage (320x240 to 4K)
+ **Robust**: Works in challenging conditions (low light, motion blur, occlusions)
+ **Angle-Invariant**: Handles side, front, overhead, and oblique camera angles
+ **Non-intrusive**: Works with standard RGB cameras (webcam, smartphone, CCTV)
+ **Markerless**: No special equipment or body markers required
+ **Comprehensive**: Combines pose-based and appearance-based analysis
+ **Clinical**: Computes 7 medically relevant gait parameters
+ **Biometric**: Supports person identification and verification
+ **Real-time capable**: 15-60 FPS processing (resolution dependent)
+ **Production-Ready**: Comprehensive error handling and graceful degradation
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```
 Input Video (CCTV/Surveillance/Standard)
@@ -41,58 +41,58 @@ YOLOv8-Pose Detection (17 keypoints, confidence 0.3)
 YOLOv8-Seg Silhouette Extraction (Human-only)
     ↓
 Parallel Feature Extraction
-    ├─→ ST-GCN Skeletal Features (40 dims)
-    ├─→ GEI Features (8,192 dims)
-    └─→ Gait Parameters (7 clinical metrics)
+    → ST-GCN Skeletal Features (40 dims)
+    → GEI Features (8,192 dims)
+    → Gait Parameters (7 clinical metrics)
     ↓
 Multi-Modal Feature Fusion (8,232 dims)
     ↓
 Analysis Outputs
-    ├─→ Adaptive Abnormality Detection (99.7% confidence)
-    ├─→ Biometric Matching (Multi-metric similarity)
-    ├─→ Clinical Assessment (7 parameters)
-    └─→ Video Annotation (Bounding boxes + labels)
+    → Adaptive Abnormality Detection (99.7% confidence)
+    → Biometric Matching (Multi-metric similarity)
+    → Clinical Assessment (7 parameters)
+    → Video Annotation (Bounding boxes + labels)
 ```
 
-## 🎬 Supported Video Sources
+## Supported Video Sources
 
-✅ **CCTV Footage** - Low resolution (320x240 to 640x480), 10-15 FPS
-✅ **Surveillance Cameras** - Various angles, lighting conditions
-✅ **Standard Videos** - HD/4K, 24-60 FPS
-✅ **Mobile Recordings** - Smartphone cameras
-✅ **Webcam Feeds** - Real-time or recorded
-✅ **Drone Footage** - Overhead perspectives
-✅ **Body-worn Cameras** - First-person views
+ **CCTV Footage** - Low resolution (320x240 to 640x480), 10-15 FPS
+ **Surveillance Cameras** - Various angles, lighting conditions
+ **Standard Videos** - HD/4K, 24-60 FPS
+ **Mobile Recordings** - Smartphone cameras
+ **Webcam Feeds** - Real-time or recorded
+ **Drone Footage** - Overhead perspectives
+ **Body-worn Cameras** - First-person views
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 gait-analysis-project/
-├── data/
-│   ├── raw_videos/          # Input videos
-│   └── sample_videos/       # Sample test videos
-├── src/
-│   ├── frame_extraction.py      # Video frame extraction
-│   ├── pose_estimation.py       # MediaPipe pose detection
-│   ├── silhouette_extraction.py # Binary silhouette generation
-│   ├── gei_generation.py        # Gait Energy Image creation
-│   ├── gait_parameters.py       # Clinical parameter computation
-│   ├── feature_fusion.py        # Hybrid feature fusion
-│   └── classification.py        # Biometric classification
-├── outputs/
-│   ├── frames/              # Extracted frames
-│   ├── pose_videos/         # Skeleton overlay videos
-│   ├── silhouettes/         # Silhouette videos
-│   ├── gei_images/          # GEI images
-│   └── plots/               # Parameter visualizations
-├── results/                 # CSV files and reports
-├── models/                  # Trained ML models
-├── main_gait_analysis.py    # Main pipeline script
-├── requirements.txt         # Python dependencies
-└── README.md               # This file
+ data/
+    raw_videos/          # Input videos
+    sample_videos/       # Sample test videos
+ src/
+    frame_extraction.py      # Video frame extraction
+    pose_estimation.py       # MediaPipe pose detection
+    silhouette_extraction.py # Binary silhouette generation
+    gei_generation.py        # Gait Energy Image creation
+    gait_parameters.py       # Clinical parameter computation
+    feature_fusion.py        # Hybrid feature fusion
+    classification.py        # Biometric classification
+ outputs/
+    frames/              # Extracted frames
+    pose_videos/         # Skeleton overlay videos
+    silhouettes/         # Silhouette videos
+    gei_images/          # GEI images
+    plots/               # Parameter visualizations
+ results/                 # CSV files and reports
+ models/                  # Trained ML models
+ main_gait_analysis.py    # Main pipeline script
+ requirements.txt         # Python dependencies
+ README.md               # This file
 ```
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -124,7 +124,7 @@ This will install:
 - scikit-learn (Machine learning)
 - tensorflow (Deep learning)
 
-## 📹 Getting Test Data
+## Getting Test Data
 
 ### Option 1: Use Sample Videos
 Download sample gait videos from:
@@ -139,15 +139,15 @@ Download sample gait videos from:
 5. Place in `data/sample_videos/` or `data/raw_videos/`
 
 ### Recording Tips
-- ✅ Side view (90° angle)
-- ✅ Full body visible
-- ✅ Good lighting
-- ✅ Plain background
-- ✅ Natural walking pace
-- ❌ Avoid occlusions
-- ❌ Avoid shadows
+-  Side view (90° angle)
+-  Full body visible
+-  Good lighting
+-  Plain background
+-  Natural walking pace
+-  Avoid occlusions
+-  Avoid shadows
 
-## 🎮 Usage
+## Usage
 
 ### Quick Start - Complete Analysis
 ```bash
@@ -228,7 +228,7 @@ results = classifier.train(X_train, y_train)
 predictions = classifier.predict(X_test)
 ```
 
-## 📊 Output Files
+## Output Files
 
 After running the analysis, check these directories:
 
@@ -252,7 +252,7 @@ After running the analysis, check these directories:
 - `results/gait_parameters.csv` - All computed parameters
 - `results/gait_analysis_report.txt` - Complete analysis report
 
-## 🔬 Gait Parameters Computed
+## Gait Parameters Computed
 
 | Parameter | Description | Clinical Significance |
 |-----------|-------------|----------------------|
@@ -263,7 +263,7 @@ After running the analysis, check these directories:
 | **Knee Angles** | Flexion angles during gait | Joint health, range of motion |
 | **Ankle Velocity** | Speed of ankle movement | Propulsion, balance |
 
-## 🎯 Applications
+## Applications
 
 ### Healthcare
 - Rehabilitation monitoring
@@ -284,7 +284,7 @@ After running the analysis, check these directories:
 - Training optimization
 - Biomechanical assessment
 
-## 🧪 Testing & Validation
+##  Testing & Validation
 
 ### Test on Sample Data
 ```bash
@@ -304,7 +304,7 @@ python main_gait_analysis.py
 - **Parameter Accuracy**: Comparison with ground truth (if available)
 - **Classification**: Accuracy, precision, recall, F1-score
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 ### Issue: MediaPipe not detecting pose
 **Solution**: Ensure good lighting, side view, full body visible
@@ -321,7 +321,7 @@ python main_gait_analysis.py
 ### Issue: No video files found
 **Solution**: Place MP4 videos in `data/sample_videos/` or `data/raw_videos/`
 
-## 📚 References
+## References
 
 1. **GaitSet**: Cross-View Gait Recognition Through Utilizing Gait as a Deep Set
 2. **Markerless Gait Analysis**: Single Camera and Computer Vision
@@ -329,15 +329,15 @@ python main_gait_analysis.py
 4. **GaitGraph**: Graph Convolutional Network for Skeleton-Based Gait Recognition
 5. **GEINet**: View-Invariant Gait Recognition Using CNN
 
-## 👥 Contributors
+## Contributors
 
 This project implements the hybrid gait analysis framework described in the research paper.
 
-## 📄 License
+## License
 
 This project is for educational and research purposes.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Areas for improvement:
 - Real-time video processing
@@ -346,10 +346,10 @@ Contributions are welcome! Areas for improvement:
 - 3D pose estimation
 - Mobile app development
 
-## 📧 Contact
+## Contact
 
 For questions or issues, please create an issue in the repository.
 
 ---
 
-**Note**: This system is designed for research and educational purposes. For clinical applications, please consult with medical professionals and ensure proper validation.
+**Note**: This system is designed for research and educational purposes. For clinical applications, please consult with medical professionals and ensure proper validation.# Final_Year_Project
